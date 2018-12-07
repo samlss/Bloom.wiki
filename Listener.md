@@ -1,4 +1,4 @@
-You can set the listener in the following ways.
+You can set the listener by the following ways.
 
 ```java
 Bloom.with(this)

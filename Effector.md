@@ -96,9 +96,26 @@ float rotationSpeed = mRandom.nextFloat()*(mMaxRotationSpeed-mMinRotationSpeed) 
 
 ### Acceleration
 
+Controls particle acceleration and acceleration direction, the acceleration direction is determined by the **acceleration angle** you set, calculated as follows:
 
+```java
+float angelInRadsAcc = (float) (accelerationAngle*Math.PI / 180f)
+
+//The x axis acceleration:  
+accelerationX = (float) (value * Math.cos(angleInRadsAcc));
+//The y axis acceleration:  
+accelerationY = (float) (value * Math.sin(angleInRadsAcc));
+```
+
+The acceleration is measured in pixels per square millisecond:
+
+```java
+float finalTranslateX = accelerationX*milliSecond*milliSecond;
+float finalTranslateY = accelerationY*milliSecond*milliSecond;
+```
 
 
 
 ### FadeOut
 
+Control the particle's fadeout effect, the fact is to control the alpha value of the particle.The fadeout start time can be [0-duration].

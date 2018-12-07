@@ -6,12 +6,12 @@ Bloom.with(this)
     .setBloomListener(new BloomListener() {
         @Override
         public void onBegin() {
-			//on bloom begin
+            //on bloom begin
         }
 
         @Override
         public void onEnd() {
-			//on bloom end
+	    //on bloom end
         }
     })
     .boom(view);
